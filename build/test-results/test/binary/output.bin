@@ -1,0 +1,4 @@
+®2026-05-28 12:59:08.012 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+Å2026-05-28 12:59:08.132 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - Application started in 0.134 seconds.
+z2026-05-28 12:59:08.134 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at http://localhost:80
+|2026-05-28 12:59:08.135 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at https://localhost:443
